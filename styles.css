@@ -474,3 +474,8 @@ p {
     font-size: 2.9rem;
   }
 }
+
+.timeline-item h3,
+.project-card h3 {
+  margin-bottom: 10px;
+}
