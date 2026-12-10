@@ -19,27 +19,55 @@
   <meta name="twitter:description" content="Infrastruttura IT, sicurezza, telefonia e integrazione IT/OT: progetti e competenze di Simone Virgili.">
   <meta name="twitter:image" content="https://virgilismn-cpu.github.io/profilo-lavorativo/thumbnail-linkedin-cv-v3.jpg">
   <link rel="canonical" href="https://virgilismn-cpu.github.io/profilo-lavorativo/">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2323312b'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='13' fill='%23f6efe4'>SV</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><text x='50%25' y='52%25' dominant-baseline='central' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='13' fill='white'>SV</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="hero">
-      <nav class="topbar">
-        <span class="brand">Simone Virgili</span>
-        <a class="ghost-link" href="#contatti">LinkedIn & contatti</a>
-      </nav>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/><path d="M5 15l.6 1.4L7 17l-1.4.6L5 19l-.6-1.4L3 17l1.4-.6z"/></symbol>
+      <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 4V10l6 4V5h6v16z"/><path d="M7 17h2M12 17h2M17 17h2"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19c3-5 6-7 9-8"/></symbol>
+      <symbol id="i-rack" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="6" rx="1.5"/><rect x="4" y="11" width="16" height="6" rx="1.5"/><path d="M8 6h.01M8 14h.01M8 20v1M16 20v1"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z"/></symbol>
+      <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 01-.6-8.96A6 6 0 0118 10a4 4 0 01-1 8z"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+      <symbol id="i-euro" viewBox="0 0 24 24"><path d="M17 6a7 7 0 100 12"/><path d="M4 10h9M4 14h9"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol>
+      <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1 1-2 4-2 6 2 0 5-1 6-2"/><path d="M9 15l-3-3c2-6 7-9 15-9 0 8-3 13-9 15z"/><circle cx="15" cy="9" r="1.5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    </defs>
+  </svg>
 
-      <div class="hero-grid">
-        <section class="hero-copy">
-          <p class="eyebrow">IT Infrastructure Specialist · IT & OT</p>
-          <h1>IT Infrastructure &amp; Innovation.</h1>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top"><span class="mono-badge">SV</span><span>Simone Virgili</span></a>
+      <nav class="nav-links" aria-label="Sezioni">
+        <a href="#progetti">Progetti</a>
+        <a href="#competenze">Competenze</a>
+        <a href="#percorso">Percorso</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+      <a class="btn btn-small" href="https://raw.githubusercontent.com/virgilismn-cpu/profilo-lavorativo/main/CV_Simone_Virgili_2026.pdf" download target="_blank" rel="noreferrer">
+        <svg class="ico"><use href="#i-download"/></svg>CV
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">IT Infrastructure Specialist · IT &amp; OT · Torino</p>
+          <h1>IT Infrastructure <span class="accent">&amp;</span> Innovation.</h1>
           <p class="lead">
             Sono il riferimento IT di un'azienda manifatturiera su due sedi: rete, server, sicurezza,
             Microsoft 365, backup, telefonia e collegamento dei reparti produttivi ai sistemi aziendali.
@@ -47,252 +75,260 @@
             intelligenza artificiale, carbon footprint e certificazione degli impianti.
           </p>
           <div class="cta-row">
-            <a class="button button-primary" href="#progetti">Progetti recenti</a>
-            <a class="button button-secondary" href="#competenze">Competenze</a>
-            <a class="button button-secondary" href="#percorso">Percorso</a>
-            <a class="button button-secondary" href="https://raw.githubusercontent.com/virgilismn-cpu/profilo-lavorativo/main/CV_Simone_Virgili_2026.pdf" download target="_blank" rel="noreferrer">Scarica CV</a>
+            <a class="btn" href="#progetti">Vedi i progetti</a>
+            <a class="btn btn-ghost" href="#contatti">Contattami</a>
           </div>
-        </section>
+        </div>
 
-        <aside class="hero-card">
-          <p class="card-label">Cosa porto in azienda</p>
-          <h2>Un unico presidio per tutto ciò che è tecnologia.</h2>
-          <ul class="signal-list">
-            <li>Disponibilità e sicurezza dell'intera infrastruttura IT</li>
-            <li>Integrazione tra IT d'ufficio e impianti produttivi (CNC, HMI, MES)</li>
-            <li>Gestione di fornitori, contratti e budget di progetto</li>
-            <li>Sostenibilità: misurazione della carbon footprint aziendale</li>
-            <li>Progetti di innovazione condotti dall'idea all'adozione</li>
+        <aside class="panel" aria-label="In sintesi">
+          <p class="panel-title">In sintesi</p>
+          <div class="stats">
+            <div class="stat"><span class="stat-num">14</span><span class="stat-lbl">anni in ambito IT</span></div>
+            <div class="stat"><span class="stat-num">55</span><span class="stat-lbl">utenti gestiti</span></div>
+            <div class="stat"><span class="stat-num">2</span><span class="stat-lbl">sedi collegate</span></div>
+            <div class="stat"><span class="stat-num">45</span><span class="stat-lbl">postazioni · 3 server</span></div>
+          </div>
+          <ul class="checks">
+            <li>Infrastruttura, sicurezza e continuità</li>
+            <li>Integrazione IT/OT: CNC, HMI, MES</li>
+            <li>Fornitori, contratti e budget</li>
+            <li>AI e sostenibilità, dall'idea all'adozione</li>
           </ul>
         </aside>
       </div>
-    </header>
+    </section>
 
-    <main>
-      <section class="section metrics">
-        <article class="metric-card">
-          <span class="metric-value">14</span>
-          <p class="metric-label">anni in ambito IT, tra assistenza, system administration e infrastruttura</p>
-        </article>
-        <article class="metric-card">
-          <span class="metric-value">55</span>
-          <p class="metric-label">utenti gestiti su 2 sedi, 45 postazioni e 3 server</p>
-        </article>
-        <article class="metric-card">
-          <span class="metric-value">IT + OT</span>
-          <p class="metric-label">dagli uffici ai reparti: macchine CNC, HMI e MES collegati alla rete aziendale</p>
-        </article>
-      </section>
-
-      <section class="section" id="progetti">
-        <div class="section-heading">
-          <p class="eyebrow">Progetti recenti</p>
-          <h2>Cosa ho fatto e cosa ha cambiato.</h2>
+    <section class="section" id="progetti">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Progetti in evidenza</p>
+          <h2>Dove faccio la differenza.</h2>
         </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <p class="timeline-period">Infrastruttura</p>
-            <h3>Riprogettazione del locale CED</h3>
-            <p>
-              Ho coordinato la riorganizzazione del CED: armadi, cablaggio e apparati riordinati
-              per avere un'infrastruttura leggibile, più semplice da mantenere e pronta a crescere.
-            </p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Telefonia IP</p>
-            <h3>Migrazione al centralino 3CX Cloud</h3>
-            <p>
-              Ho portato l'azienda sul centralino 3CX in cloud e ne gestisco l'esercizio:
-              interni, account SIP, telefoni Yealink con provisioning automatico e supporto agli utenti.
-            </p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Cloud & collaboration</p>
-            <h3>Passaggio a Microsoft 365</h3>
-            <p>
-              Ho gestito la migrazione dell'azienda a Microsoft 365: caselle su Exchange Online,
-              Teams, OneDrive e SharePoint, con il passaggio degli utenti ai nuovi strumenti.
-            </p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Integrazione IT/OT</p>
-            <h3>Reparti produttivi in rete</h3>
-            <p>
-              Collego macchine CNC, tablet di reparto e pannelli HMI alla rete e al sistema MES,
-              con scambio dati via OPC-UA. È il punto in cui l'IT incontra direttamente la produzione.
-            </p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Innovazione di processo</p>
+
+        <div class="featured">
+          <article class="card card-feature">
+            <div class="card-top">
+              <span class="icon-box"><svg class="ico"><use href="#i-ai"/></svg></span>
+              <span class="badge badge-progress">In corso</span>
+            </div>
             <h3>Intelligenza artificiale per qualità e acquisti</h3>
             <p>
               Faccio da ponte tra i reparti e un partner esterno per introdurre strumenti AI
               che accelerano analisi documentali, raccolta di informazioni e attività ripetitive.
               In azienda utilizziamo già Claude come assistente AI. Seguo esigenze, fattibilità tecnica e adozione.
             </p>
+            <div class="tags"><span>Claude</span><span>Analisi documentale</span><span>Change management</span></div>
           </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Infrastruttura AI</p>
-            <h3>Server di virtualizzazione per l'ambiente AI</h3>
+
+          <article class="card card-feature">
+            <div class="card-top">
+              <span class="icon-box"><svg class="ico"><use href="#i-factory"/></svg></span>
+              <span class="badge badge-ongoing">Continuativo</span>
+            </div>
+            <h3>Reparti produttivi in rete</h3>
             <p>
-              Ho preparato un host Windows Server 2025 con Hyper-V, integrato in dominio e con il gestionale,
-              per ospitare i carichi AI. Accesso remoto protetto, permessi granulari sui dati
-              e pianificazione della crescita dello storage.
+              Collego macchine CNC, tablet di reparto e pannelli HMI alla rete e al sistema MES,
+              con scambio dati via OPC-UA. È il punto in cui l'IT incontra direttamente la produzione.
             </p>
+            <div class="tags"><span>CNC</span><span>HMI</span><span>MES</span><span>OPC-UA</span></div>
           </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Obiettivo 2027</p>
-            <h3>Assistente AI interno, sui server aziendali</h3>
-            <p>
-              Seguo l'introduzione di un assistente AI che gira in azienda: consulta posta, documenti e gestionale
-              rispettando i permessi Active Directory e NTFS di ogni utente, chiede approvazione prima di ogni azione
-              verso l'esterno e registra tutto in un diario delle attività. I dati non escono dall'azienda.
-            </p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Sostenibilità</p>
+
+          <article class="card card-feature">
+            <div class="card-top">
+              <span class="icon-box"><svg class="ico"><use href="#i-leaf"/></svg></span>
+              <span class="badge badge-done">Scope 1-2 ✓</span>
+            </div>
             <h3>Carbon footprint: da Scope 1 e 2 a Scope 3</h3>
             <p>
               Ho individuato il partner per la misurazione delle emissioni e seguo il progetto:
               per il 2025 abbiamo completato la rendicontazione Scope 1 e 2, anche grazie ai meter
               che misurano in cloud i consumi elettrici di ogni reparto. Per il 2026 l'obiettivo è lo Scope 3.
             </p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Impianti & facility</p>
-            <h3>Certificazione dell'impianto elettrico e servizi</h3>
-            <p>
-              Gestisco l'intero budget per la certificazione dell'impianto elettrico, dai preventivi all'avanzamento dei lavori.
-              Ho seguito inoltre la supervisione remota di corrente, acqua e gas e la videosorveglianza in cloud.
-            </p>
+            <div class="tags"><span>Scope 1-2-3</span><span>Energy metering</span><span>ESG</span></div>
           </article>
         </div>
-      </section>
 
-      <section class="section" id="come-lavoro">
-        <div class="section-heading">
-          <p class="eyebrow">Come lavoro</p>
+        <div class="section-head section-head-sub">
+          <p class="kicker">Altri progetti</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-compact">
+            <div class="card-top">
+              <span class="icon-box icon-sm"><svg class="ico"><use href="#i-cloud"/></svg></span>
+              <span class="badge badge-done">Completato</span>
+            </div>
+            <h4>Passaggio a Microsoft 365</h4>
+            <p>Migrazione dell'azienda: caselle su Exchange Online, Teams, OneDrive e SharePoint, con il passaggio degli utenti ai nuovi strumenti.</p>
+          </article>
+          <article class="card card-compact">
+            <div class="card-top">
+              <span class="icon-box icon-sm"><svg class="ico"><use href="#i-phone"/></svg></span>
+              <span class="badge badge-ongoing">In esercizio</span>
+            </div>
+            <h4>Centralino 3CX Cloud</h4>
+            <p>Migrazione alla telefonia in cloud e gestione dell'esercizio: interni, account SIP, telefoni Yealink con provisioning automatico.</p>
+          </article>
+          <article class="card card-compact">
+            <div class="card-top">
+              <span class="icon-box icon-sm"><svg class="ico"><use href="#i-rack"/></svg></span>
+              <span class="badge badge-done">Completato</span>
+            </div>
+            <h4>Riprogettazione del CED</h4>
+            <p>Armadi, cablaggio e apparati riordinati: un'infrastruttura leggibile, più semplice da mantenere e pronta a crescere.</p>
+          </article>
+          <article class="card card-compact">
+            <div class="card-top">
+              <span class="icon-box icon-sm"><svg class="ico"><use href="#i-layers"/></svg></span>
+              <span class="badge badge-done">Completato</span>
+            </div>
+            <h4>Server di virtualizzazione per l'AI</h4>
+            <p>Host Windows Server 2025 con Hyper-V, integrato in dominio e con il gestionale, con accesso remoto protetto e permessi granulari.</p>
+          </article>
+          <article class="card card-compact">
+            <div class="card-top">
+              <span class="icon-box icon-sm"><svg class="ico"><use href="#i-chip"/></svg></span>
+              <span class="badge badge-planned">2027</span>
+            </div>
+            <h4>Assistente AI interno on-premise</h4>
+            <p>Un assistente sui server aziendali che rispetta i permessi AD/NTFS, chiede approvazione prima di agire e registra tutto. I dati non escono dall'azienda.</p>
+          </article>
+          <article class="card card-compact">
+            <div class="card-top">
+              <span class="icon-box icon-sm"><svg class="ico"><use href="#i-bolt"/></svg></span>
+              <span class="badge badge-progress">In corso</span>
+            </div>
+            <h4>Impianto elettrico e facility</h4>
+            <p>Gestione dell'intero budget per la certificazione dell'impianto elettrico. Supervisione remota di corrente, acqua e gas e videosorveglianza in cloud.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="come-lavoro">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Come lavoro</p>
           <h2>Quattro responsabilità, un solo referente.</h2>
         </div>
-        <div class="project-grid">
-          <article class="project-card accent-amber">
-            <p class="project-type">Continuità operativa</p>
-            <h3>Sistemi sempre disponibili</h3>
-            <p>
-              Server, rete, firewall, VPN e backup sotto controllo. Assistenza di I e II livello
-              su 30–40 richieste a settimana, con l'obiettivo di risolvere alla causa e non solo al sintomo.
-            </p>
-          </article>
-          <article class="project-card accent-sage">
-            <p class="project-type">Fornitori & budget</p>
-            <h3>Dal preventivo al collaudo</h3>
-            <p>
-              Confronto offerte, gestisco contratti, interventi e budget di progetto,
-              come quello per la certificazione dell'impianto elettrico, e verifico che quello che si paga venga consegnato.
-            </p>
-          </article>
-          <article class="project-card accent-coral">
-            <p class="project-type">Produzione</p>
-            <h3>IT al servizio dei reparti</h3>
-            <p>
-              Conosco i processi di produzione, qualità e acquisti, e scelgo le soluzioni
-              in base a quello che serve a chi lavora, non alla tecnologia di moda.
-            </p>
-          </article>
-          <article class="project-card accent-ink">
-            <p class="project-type">Innovazione</p>
-            <h3>Progetti che arrivano in fondo</h3>
-            <p>
-              AI, carbon footprint, monitoraggio energetico: porto le idee fino all'adozione,
-              misurando l'impatto e coinvolgendo gli utenti.
-            </p>
-          </article>
+        <div class="grid-4">
+          <div class="pillar">
+            <span class="icon-box"><svg class="ico"><use href="#i-shield"/></svg></span>
+            <h4>Continuità operativa</h4>
+            <p>Server, rete, firewall, VPN e backup sotto controllo. Assistenza di I e II livello su 30–40 richieste a settimana, risolvendo alla causa.</p>
+          </div>
+          <div class="pillar">
+            <span class="icon-box"><svg class="ico"><use href="#i-euro"/></svg></span>
+            <h4>Fornitori &amp; budget</h4>
+            <p>Confronto offerte, gestisco contratti, interventi e budget di progetto, e verifico che quello che si paga venga consegnato.</p>
+          </div>
+          <div class="pillar">
+            <span class="icon-box"><svg class="ico"><use href="#i-gear"/></svg></span>
+            <h4>IT al servizio dei reparti</h4>
+            <p>Conosco produzione, qualità e acquisti, e scelgo le soluzioni in base a quello che serve a chi lavora.</p>
+          </div>
+          <div class="pillar">
+            <span class="icon-box"><svg class="ico"><use href="#i-rocket"/></svg></span>
+            <h4>Innovazione concreta</h4>
+            <p>AI, carbon footprint, monitoraggio energetico: porto le idee fino all'adozione, misurando l'impatto.</p>
+          </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section focus" id="competenze">
-        <div class="section-heading">
-          <p class="eyebrow">Competenze</p>
+    <section class="section" id="competenze">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Competenze</p>
           <h2>Le tecnologie che gestisco ogni giorno.</h2>
         </div>
-        <div class="pillars">
-          <article class="pillar">
-            <h3>Sistemi & Cloud</h3>
-            <p>Windows Server, Active Directory, GPO e permessi NTFS, Hyper-V, Microsoft 365 ed Exchange Online, migrazioni email, backup e disaster recovery su NAS.</p>
-          </article>
-          <article class="pillar">
-            <h3>Reti & Sicurezza</h3>
-            <p>TCP/IP, VLAN, DNS, DHCP, VPN site-to-site e client, firewall WatchGuard, switch Aruba e Netgear, Wi-Fi aziendale.</p>
-          </article>
-          <article class="pillar">
-            <h3>Telefonia & Collaboration</h3>
-            <p>3CX Cloud, telefoni Yealink, SIP e provisioning automatico, Teams, OneDrive e SharePoint.</p>
-          </article>
-          <article class="pillar">
-            <h3>Industrial IT / OT</h3>
-            <p>Collegamento di macchine CNC, HMI e tablet di reparto, integrazione MES, comunicazione OPC-UA, monitoraggio impianti ed energia.</p>
-          </article>
+        <div class="skills">
+          <div class="skill-group">
+            <h4>Sistemi &amp; Cloud</h4>
+            <div class="chips"><span>Windows Server</span><span>Active Directory</span><span>GPO</span><span>NTFS</span><span>Hyper-V</span><span>Microsoft 365</span><span>Exchange Online</span><span>Backup &amp; DR</span></div>
+          </div>
+          <div class="skill-group">
+            <h4>Reti &amp; Sicurezza</h4>
+            <div class="chips"><span>TCP/IP</span><span>VLAN</span><span>DNS / DHCP</span><span>VPN</span><span>WatchGuard</span><span>Aruba</span><span>Netgear</span><span>Wi-Fi</span></div>
+          </div>
+          <div class="skill-group">
+            <h4>Telefonia &amp; Collaboration</h4>
+            <div class="chips"><span>3CX Cloud</span><span>Yealink</span><span>SIP</span><span>Provisioning</span><span>Teams</span><span>SharePoint</span><span>OneDrive</span></div>
+          </div>
+          <div class="skill-group">
+            <h4>Industrial IT / OT</h4>
+            <div class="chips"><span>CNC</span><span>HMI</span><span>MES</span><span>OPC-UA</span><span>Energy metering</span><span>Monitoraggio impianti</span></div>
+          </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section" id="percorso">
-        <div class="section-heading">
-          <p class="eyebrow">Percorso</p>
-          <h2>Quattordici anni costruiti sul campo.</h2>
+    <section class="section section-alt" id="percorso">
+      <div class="wrap percorso-grid">
+        <div>
+          <div class="section-head">
+            <p class="kicker">Percorso</p>
+            <h2>Quattordici anni costruiti sul campo.</h2>
+          </div>
+          <ol class="timeline">
+            <li>
+              <span class="tl-date">Lug 2024 – oggi</span>
+              <h4>IT Technical Specialist · Fastloc, Pianezza</h4>
+              <p>Infrastruttura, sicurezza, Microsoft 365, telefonia e integrazione IT/OT. Budget, fornitori, carbon footprint e progetti AI.</p>
+            </li>
+            <li>
+              <span class="tl-date">Set 2019 – Lug 2024</span>
+              <h4>IT Technical Specialist · Model5, Orbassano</h4>
+              <p>Gestione autonoma del parco informatico, dei server e dei backup. Rinnovo dei contratti e acquisti IT con i fornitori.</p>
+            </li>
+            <li>
+              <span class="tl-date">Nov 2015 – Ago 2019</span>
+              <h4>Tecnico IT · Tyco Electronics, Collegno</h4>
+              <p>Supporto IT in un polo logistico automatizzato: terminali barcode, rete, postazioni e SAP.</p>
+            </li>
+            <li>
+              <span class="tl-date">Mar 2012 – Ott 2015</span>
+              <h4>Tecnico IT · InfoNet Solutions, Torino</h4>
+              <p>Assistenza on-site e da remoto per PMI, piccole reti LAN, primi passi con Active Directory.</p>
+            </li>
+          </ol>
         </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <p class="timeline-period">Lug 2024 – oggi</p>
-            <h3>IT Technical Specialist · Fastloc, Pianezza</h3>
-            <p>Infrastruttura, sicurezza, Microsoft 365, telefonia e integrazione IT/OT. Budget, fornitori, carbon footprint e progetti AI.</p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Set 2019 – Lug 2024</p>
-            <h3>IT Technical Specialist · Model5, Orbassano</h3>
-            <p>Gestione autonoma del parco informatico, dei server e dei backup. Rinnovo dei contratti e acquisti IT con i fornitori.</p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Nov 2015 – Ago 2019</p>
-            <h3>Tecnico IT · Tyco Electronics, Collegno</h3>
-            <p>Supporto IT in un polo logistico automatizzato: terminali barcode, rete, postazioni e SAP.</p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Mar 2012 – Ott 2015</p>
-            <h3>Tecnico IT · InfoNet Solutions, Torino</h3>
-            <p>Assistenza on-site e da remoto per PMI, piccole reti LAN, primi passi con Active Directory.</p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Formazione</p>
-            <h3>Perito Meccanico e Meccatronico</h3>
-            <p>Istituto Internazionale, Torino. Una base tecnica che oggi mi aiuta a parlare la stessa lingua dei reparti produttivi.</p>
-          </article>
-          <article class="timeline-item">
-            <p class="timeline-period">Certificazione</p>
-            <h3>Introduction to Cybersecurity</h3>
+
+        <aside class="side-cards">
+          <div class="card card-compact">
+            <p class="kicker">Formazione</p>
+            <h4>Perito Meccanico e Meccatronico</h4>
+            <p>Istituto Internazionale, Torino. Una base tecnica che mi aiuta a parlare la stessa lingua dei reparti produttivi.</p>
+          </div>
+          <div class="card card-compact">
+            <p class="kicker">Certificazione</p>
+            <h4>Introduction to Cybersecurity</h4>
             <p>Cisco Networking Academy: minacce, vulnerabilità, protezione dei dati e sicurezza della rete.</p>
-            <a class="verify-link" href="https://www.credly.com/badges/c26224a2-ac57-48b3-ac77-3286cdf584a4" target="_blank" rel="noreferrer">
-              Verifica su Credly
-              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            <a class="link" href="https://www.credly.com/badges/c26224a2-ac57-48b3-ac77-3286cdf584a4" target="_blank" rel="noreferrer">
+              Verifica su Credly <svg class="ico ico-xs"><use href="#i-arrow"/></svg>
             </a>
-          </article>
-        </div>
-      </section>
-    </main>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
 
-    <footer class="footer" id="contatti">
+  <footer class="footer" id="contatti">
+    <div class="wrap footer-grid">
       <div>
-        <p class="eyebrow">Contatti</p>
+        <p class="kicker kicker-light">Contatti</p>
         <h2>Parliamo di infrastruttura, sicurezza e progetti IT.</h2>
       </div>
-      <div class="contact-box">
-        <p><strong>Email</strong><br><a class="footer-link" href="mailto:virgili.smn@gmail.com">virgili.smn@gmail.com</a></p>
-        <p><strong>LinkedIn</strong><br><a class="footer-link" href="https://www.linkedin.com/in/simonevirgili" target="_blank" rel="noreferrer">linkedin.com/in/simonevirgili</a></p>
-        <p><strong>CV</strong><br>
-          <a class="footer-link" href="https://raw.githubusercontent.com/virgilismn-cpu/profilo-lavorativo/main/CV_Simone_Virgili_2026.pdf" download target="_blank" rel="noreferrer">Scarica il curriculum (PDF)</a>
-        </p>
-        <p><strong>Ruolo</strong><br>IT Infrastructure Specialist · System Administration · IT/OT Integration</p>
+      <div class="contact-list">
+        <a href="mailto:virgili.smn@gmail.com"><span>Email</span>virgili.smn@gmail.com</a>
+        <a href="https://www.linkedin.com/in/simonevirgili" target="_blank" rel="noreferrer"><span>LinkedIn</span>linkedin.com/in/simonevirgili</a>
+        <a href="https://raw.githubusercontent.com/virgilismn-cpu/profilo-lavorativo/main/CV_Simone_Virgili_2026.pdf" download target="_blank" rel="noreferrer"><span>CV</span>Scarica il curriculum (PDF)</a>
       </div>
-    </footer>
-  </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Simone Virgili</span>
+      <span>IT Infrastructure Specialist · System Administration · IT/OT Integration</span>
+    </div>
+  </footer>
 </body>
 </html>
